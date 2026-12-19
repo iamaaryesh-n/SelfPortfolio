@@ -6,7 +6,7 @@ function About() {
     <div className="container content-panel panel-detail panel-about">
       <div className="section-header about-section-title">
         <h2>About</h2>
-        <p>Computer Science Engineering Student | Full Stack Developer</p>
+        <p>CSE Student | Python, Data &amp; AI Application Development | MERN Stack</p>
       </div>
       <section className="about-panel">
         <div className="about-main-card">
@@ -30,17 +30,17 @@ function About() {
           </div>
 
           <article className="about-copy-card">
-            <h3>Computer Science Engineering Student | Full Stack Developer</h3>
+            <h3>CSE Student | Python, Data &amp; AI Application Development | MERN Stack</h3>
             <p className="about-intro">
-              I am a third-year Computer Science Engineering student at Shri Vaishnav Vidyapeeth Vishwavidyalaya (SVVV), Indore, with a strong interest in full-stack web development and modern software engineering. I enjoy building scalable, user-focused web applications and solving real-world problems through technology.
+              I am a fourth-year Computer Science Engineering student at Shri Vaishnav Vidyapeeth Vishwavidyalaya (SVVV), Indore, with hands-on experience shipping a deployed, production-grade platform end-to-end. I enjoy owning a feature from database schema to UI and solving real-world problems through technology.
             </p>
 
             <p className="about-body">
-              My primary focus is on MERN Stack development, where I continuously improve my skills by working on practical projects and exploring modern development practices. Alongside web development, I am also learning Artificial Intelligence and Machine Learning to understand how intelligent systems can enhance software solutions.
+              I have a strong working command of Python for data manipulation (Pandas, NumPy) and SQL, alongside full-stack development with the MERN stack. I am actively learning Machine Learning, LLMs, prompt engineering and RAG, and I applied this foundation in my Heart Screening Aid project, a risk-screening web app built with Scikit-learn, FastAPI and React.
             </p>
 
             <p className="about-body">
-              I am passionate about continuous learning, problem solving, and building impactful digital experiences. My goal is to grow as a software developer, strengthen my engineering fundamentals, and contribute to meaningful projects while collaborating with talented teams.
+              I am passionate about continuous learning, problem solving, and building impactful digital experiences. My goal is to grow as an applied AI and software engineer, strengthen my engineering fundamentals, and contribute to real-world, data-driven solutions while collaborating with talented teams.
             </p>
           </article>
         </div>
@@ -52,18 +52,18 @@ function About() {
             <div className="fact-row"><strong>Phone:</strong> +91 7248979986</div>
             <div className="fact-row"><strong>City:</strong> Indore, Madhya Pradesh, India</div>
             <div className="fact-row"><strong>Degree:</strong> B.Tech (Computer Science Engineering)</div>
-            <div className="fact-row"><strong>Availability:</strong> Open to Internships &amp; Collaborations</div>
+            <div className="fact-row"><strong>Availability:</strong> Open to Internships, Graduate Roles &amp; Collaborations</div>
             <div className="fact-row"><strong>Email:</strong> <a href="mailto:aaryesh364@gmail.com">aaryesh364@gmail.com</a></div>
           </div>
 
           <div className="about-interests">
             <div className="interests-title">Key Interests</div>
             <ul>
-              <li>Artificial Intelligence</li>
+              <li>Applied AI &amp; Machine Learning</li>
+              <li>LLMs, RAG &amp; Agentic AI</li>
               <li>MERN Stack Development</li>
               <li>Data Structures &amp; Algorithms</li>
               <li>Cloud Computing</li>
-              <li>Open Source Development</li>
               <li>Problem Solving</li>
             </ul>
           </div>

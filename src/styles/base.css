@@ -427,3 +427,83 @@ p {
 .custom-cursor.is-active {
   opacity: 0.95;
 }
+
+/* ─────────────────────────────────────────
+   SCROLLBARS — sakura cream theme
+───────────────────────────────────────── */
+
+/* 1. Hide the browser's default page scrollbar (page still scrolls) */
+html,
+body {
+  scrollbar-width: none;        /* Firefox */
+  -ms-overflow-style: none;     /* old Edge */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;                /* Chrome, Edge, Safari */
+  width: 0;
+  height: 0;
+}
+
+/* 2. Custom themed scrollbar for the content area and text areas */
+.content-shell,
+textarea,
+.mobile-nav {
+  scrollbar-gutter: auto;
+}
+
+.content-shell::-webkit-scrollbar,
+textarea::-webkit-scrollbar,
+.mobile-nav::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.content-shell::-webkit-scrollbar-track,
+textarea::-webkit-scrollbar-track,
+.mobile-nav::-webkit-scrollbar-track {
+  background: rgba(226, 213, 200, 0.28);
+  border-radius: 999px;
+}
+
+.content-shell::-webkit-scrollbar-thumb,
+textarea::-webkit-scrollbar-thumb,
+.mobile-nav::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--sakura), var(--sakura-accent));
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  min-height: 40px;
+}
+
+.content-shell::-webkit-scrollbar-thumb:hover,
+textarea::-webkit-scrollbar-thumb:hover,
+.mobile-nav::-webkit-scrollbar-thumb:hover {
+  background: var(--sakura-accent);
+  background-clip: padding-box;
+}
+
+/* remove the up/down arrow buttons */
+.content-shell::-webkit-scrollbar-button,
+textarea::-webkit-scrollbar-button,
+.mobile-nav::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.content-shell::-webkit-scrollbar-corner,
+textarea::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Firefox (and any browser without ::-webkit-scrollbar support) */
+@supports not selector(::-webkit-scrollbar) {
+  .content-shell,
+  textarea,
+  .mobile-nav {
+    scrollbar-width: thin;
+    scrollbar-color: var(--sakura-accent) rgba(226, 213, 200, 0.28);
+  }
+}

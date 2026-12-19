@@ -16,7 +16,7 @@ const projects = [
     stack: ['React', 'Vite', 'Supabase', 'Zustand', 'Tailwind CSS', 'TipTap'],
     description:
       'A realtime collaboration platform with encrypted public/private Vaults, personal diaries, live chat, and social interactions — featuring optimistic UI, role-based access, and rich text editing.',
-    liveUrl: 'https://landingvaultnotes.vercel.app',
+    liveUrl: 'https://vaultnotes-seven.vercel.app',
     githubUrl: 'https://github.com/iamaaryesh-n/vaultnotes',
   },
   {
@@ -46,6 +46,19 @@ const projects = [
       'A full-stack timetable system automating PDF timetable parsing via regex extraction into structured DB records, with REST APIs and a responsive frontend for students and faculty.',
     liveUrl: null,
     githubUrl: 'https://github.com/iamaaryesh-n/SmartCampus',
+  },
+  {
+    id: 'heart-screening-aid',
+    thumbVariant: 'agentic',
+    thumbLabel: 'ML Web App',
+    thumbText: 'Heart\nScreening\nAid',
+    title: 'Heart Screening Aid',
+    subtitle: 'Heart Disease Risk Screening Web App',
+    stack: ['Python', 'Scikit-learn', 'FastAPI', 'React', 'PostgreSQL', 'Docker', 'GitHub Actions'],
+    description:
+      'A deployed screening prototype that estimates coronary artery disease likelihood with logistic regression (held-out ROC AUC 0.83–0.87 on UCI data), with role-based access, account lockout, PDF lab-report value extraction and patient risk trend charts. Containerized with Docker, with 71 automated backend tests running on every push via GitHub Actions.',
+    liveUrl: 'https://heart-risk-system.vercel.app',
+    githubUrl: 'https://github.com/iamaaryesh-n/heart-risk-system',
   },
 ];
 
@@ -119,8 +132,8 @@ function Projects() {
       <div className="section-header projects-section-title">
         <h2>Projects</h2>
         <p>
-          A selection of things I've built — from realtime platforms to browser
-          tools and campus systems.
+          A selection of things I've built — from realtime platforms and campus systems
+          to machine-learning web apps.
         </p>
       </div>
 

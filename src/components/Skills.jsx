@@ -2,37 +2,36 @@ import React from 'react';
 
 const skillCategories = [
   {
-    title: 'Frontend',
-    icon: 'frontend',
-    items: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Responsive Design'],
+    title: 'AI / ML',
+    icon: 'exploring',
+    items: ['TensorFlow', 'Scikit-learn', 'OpenCV', 'Grad-CAM', 'NLP'],
     featured: true,
   },
   {
-    title: 'Backend',
-    icon: 'backend',
-    items: ['Node.js', 'Express.js', 'REST APIs', 'Authentication'],
+    title: 'LLMs & Agentic AI',
+    icon: 'programming',
+    items: ['LLMs', 'LangChain', 'LangGraph', 'Agentic AI', 'Prompt Engineering', 'RAG'],
     featured: true,
-  },
-  {
-    title: 'Database',
-    icon: 'database',
-    items: ['MongoDB', 'SQLite', 'Database Design'],
   },
   {
     title: 'Programming',
     icon: 'programming',
-    items: ['JavaScript', 'Python', 'Data Structures & Algorithms'],
+    items: ['Python', 'C++', 'SQL', 'JavaScript', 'Data Structures & Algorithms'],
   },
   {
-    title: 'Tools',
+    title: 'Web Development',
+    icon: 'frontend',
+    items: ['React.js', 'Node.js', 'FastAPI', 'Flask', 'REST APIs'],
+  },
+  {
+    title: 'Cloud & Tools',
     icon: 'tools',
-    items: ['Git', 'GitHub', 'VS Code', 'Postman'],
+    items: ['Azure AI Services', 'AWS', 'Docker', 'Git & GitHub', 'GitHub Actions'],
   },
   {
-    title: 'Exploring',
-    icon: 'exploring',
-    items: ['Artificial Intelligence', 'Machine Learning', 'Agentic AI Systems', 'Cloud Technologies'],
-    muted: true,
+    title: 'Data & Core CS',
+    icon: 'database',
+    items: ['Pandas & NumPy', 'SQL / PostgreSQL', 'OOP', 'Operating Systems', 'DBMS', 'Computer Networks'],
   },
 ];
 
@@ -99,8 +98,8 @@ function Skills() {
     <div className="container content-panel panel-detail panel-skills">
       <div className="section-header skills-section-header">
         <div className="eyebrow">Skills</div>
-        <h2>Technologies I Use to Build Modern Web Applications</h2>
-        <p>Full Stack Web Development is my primary focus. I’m also currently exploring AI and ML to broaden how I approach software problems.</p>
+        <h2>Technologies I Use to Build Data-Driven &amp; AI Applications</h2>
+        <p>Python, data and applied AI are my main focus, backed by full-stack development with the MERN stack. I’m actively learning ML, LLMs and RAG to build real-world, data-driven solutions.</p>
       </div>
 
       <div className="skills-grid-cards">

@@ -3,9 +3,9 @@ import portfolioImage from '../assets/avtar.png';
 
 function Hero({ openSection }) {
   const roles = [
-    'Full Stack Developer',
+    'Python · Data & AI Developer',
     'Engineering Student · AI Builder',
-    'MERN · Python · ML',
+    'MERN · Python · ML · RAG',
     'Building real-world systems',
   ];
 
@@ -42,9 +42,9 @@ function Hero({ openSection }) {
   return (
     <div className="container hero-grid content-panel panel-home">
       <div className="hero-copy">
-        <div className="hero-badge" aria-label="Open to Internships & Collaborations">
+        <div className="hero-badge" aria-label="Open to Internships, Graduate Roles & Collaborations">
           <span className="hero-badge-icon" aria-hidden="true">🌸</span>
-          <span>Open to Internships &amp; Collaborations</span>
+          <span>Open to Internships &amp; Graduate Roles</span>
         </div>
         <h1 className="hero-title">
           <span className="hero-intro">Hi, I'm</span>
@@ -54,7 +54,7 @@ function Hero({ openSection }) {
           <span>{displayText}</span>
           <span className="typing-caret" aria-hidden="true" />
         </div>
-        <p className="hero-desc">I’m a third-year Computer Science Engineering student passionate about building modern web applications and solving real-world problems through technology. My focus is on creating practical, scalable solutions while continuously expanding my knowledge of software development and intelligent systems.</p>
+        <p className="hero-desc">I’m a fourth-year Computer Science Engineering student who builds and ships full-stack and AI-powered applications, from database schema to UI. I work with Python, SQL and the MERN stack, and I’m actively exploring Machine Learning, LLMs and RAG to build practical, data-driven solutions.</p>
         <div className="cta-row">
           <button className="btn" type="button" onClick={() => openSection('projects')}>
             View Projects
